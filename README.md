@@ -1,4 +1,8 @@
-# Begiventor BD Pipeline
+<p align="center">
+  <img src="logo.png" alt="Begiventor" width="320">
+</p>
+
+<h1 align="center">Begiventor BD Pipeline</h1>
 
 Aplikasi web untuk tim marketing Begiventor mencatat klien (lead) dan memantau follow-up bersama-sama. Setiap anggota tim masuk dengan akunnya sendiri, dan semua data tersimpan di satu database yang sama.
 
@@ -28,6 +32,7 @@ Aplikasi web untuk tim marketing Begiventor mencatat klien (lead) dan memantau f
 ```
 begiventor-crm/
 ├── index.html   # seluruh aplikasi, termasuk logo
+├── logo.png     # logo untuk README
 └── README.md
 ```
 
